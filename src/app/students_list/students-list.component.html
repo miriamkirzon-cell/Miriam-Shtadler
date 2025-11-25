@@ -1,0 +1,12 @@
+<h2>רשימת סטודנטים</h2>
+<ul>
+  <li *ngFor="let student of students">
+    {{ student.firstName }} {{ student.lastName }} - ממוצע: {{ student.average }}
+  </li>
+</ul>
+<p *ngIf="students.length > 2">יש מלא סטודנטים!</p>
+<ul>
+  <li *ngFor="let student of students" (click)="onStudentClick(student)">
+    {{ student.firstName }} {{ student.lastName }} - ממוצע: {{ student.average }}
+  </li>
+</ul>
